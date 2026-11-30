@@ -158,7 +158,7 @@ export async function getPlaceInfo(
         if (vm) naverReviewCount = parseInt(vm[1].replace(/,/g, ''));
         const bm = line.match(/블로그 리뷰\s*([\d,]+)/);
         if (bm) naverBlogReviewCount = parseInt(bm[1].replace(/,/g, ''));
-        if (!address && /^(서울|부산|대구|인천|광주|대전|울산|경기|충|전|강원|제주)/.test(line) &&
+        if (!address && /^(서울|부산|대구|인천|광주|대전|울산|경기|충|전|강원|제주|경남|경북|경상)\S{0,6}\s+\S+(시|군|구)(\s|$)|^세종\S{0,6}\s+\S/.test(line) &&
             line.length > 5 && line.length < 80) address = line;
         if (!phone && /^(0\d{1,2}[-)]|0507|1\d{3}[-)])/.test(line)) phone = line.split(/\s/)[0];
         if (line.startsWith('http') && !homepage) homepage = line;

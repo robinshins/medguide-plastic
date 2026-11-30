@@ -9,7 +9,7 @@ const openai = () => (_openai ??= new OpenAI({ apiKey: process.env.OPENAI_API_KE
 
 // Cheap classification work. Same model as the article now, but kept as its own constant
 // so matching can be moved off if the article model ever changes tier.
-const MATCH_MODEL = 'gpt-5.4-mini';
+const MATCH_MODEL = 'gpt-6-luna';
 
 export interface PendingMatch {
   placeId: string;
